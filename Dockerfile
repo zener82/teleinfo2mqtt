@@ -1,7 +1,7 @@
 # Common Stage
 FROM node:18-alpine as base
 
-LABEL maintainer="fmartinou"
+LABEL maintainer="zener82"
 
 WORKDIR /home/node/app
 ENV LOG_FORMAT=text
@@ -30,8 +30,8 @@ ARG IMAGE_VERSION
 
 # OCI Meta information
 LABEL \
-    org.opencontainers.image.authors="fmartinou (https://github.com/fmartinou)" \
-    org.opencontainers.image.source="https://github.com/fmartinou/teleinfo2mqtt" \
+    org.opencontainers.image.authors="zener82 (https://github.com/zener82)" \
+    org.opencontainers.image.source="https://github.com/zener82/teleinfo2mqtt" \
     org.opencontainers.image.version=${IMAGE_VERSION} \
     org.opencontainers.image.title="teleinfo2mqtt" \
     org.opencontainers.image.description="teleinfo2mqtt allows you to read Teleinfo frames from a Serial port and publish them to an Mqtt broker." \
