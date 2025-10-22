@@ -10,18 +10,18 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/fmartinou/teleinfo2mqtt.git"
+    "url": "git+https://github.com/zener82/teleinfo2mqtt.git"
   },
   "keywords": [
     "teleinfo",
     "mqtt"
   ],
-  "author": "fmartinou",
+  "author": "zener82",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/fmartinou/teleinfo2mqtt/issues"
+    "url": "https://github.com/zener82/teleinfo2mqtt/issues"
   },
-  "homepage": "https://github.com/fmartinou/teleinfo2mqtt#readme",
+  "homepage": "https://github.com/zener82/teleinfo2mqtt#readme",
   "dependencies": {
     "@serialport/parser-readline": "12.0.0",
     "async-mqtt": "2.6.3",
